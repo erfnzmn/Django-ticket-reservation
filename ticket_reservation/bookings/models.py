@@ -3,7 +3,7 @@ from django.contrib.auth.models import User
 from transport.models import Transport
 # Create your models here.
 
-class bookings(models.Model):
+class Booking(models.Model):
     user = models.ForeignKey(User, on_delete=models.CASCADE)
     transport = models.ForeignKey(Transport, on_delete= models.CASCADE)
     seat_number = models.IntegerField()
