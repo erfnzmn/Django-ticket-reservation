@@ -1,6 +1,5 @@
 from rest_framework import serializers
-from .models import Booking 
-
+from .models import Booking
 
 class BookingSerializer(serializers.ModelSerializer):
     class Meta:
@@ -8,11 +7,11 @@ class BookingSerializer(serializers.ModelSerializer):
         fields = '__all__'
         read_only_fields = ['user', 'booked_at']
 
-        def validate(self, data):
-            transport = data['transport']
-            seat_number = data['seat_number']
+    def validate(self, data):
+        transport = data['transport']
+        seat_number = data['seat_number']
 
-            if Booking.objects.filter(transport = transport, seat_number=seat_number).exists():
-                raise serializers.ValidationError("This seat has already been reserved!")
-            
-            return data
+        if Booking.objects.filter(transport=transport, seat_number=seat_number).exists():
+            raise serializers.ValidationError("این صندلی قبلاً رزرو شده است.")
+
+        return data

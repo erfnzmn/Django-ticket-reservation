@@ -1,0 +1,18 @@
+# فایل‌های پایتون کامپایل‌شده
+*.pyc
+__pycache__/
+
+# فایل دیتابیس محلی
+db.sqlite3
+
+# محیط مجازی
+env/
+venv/
+
+# فایل‌های سیستم‌عامل
+.DS_Store
+Thumbs.db
+
+# فایل‌های VSCode یا PyCharm
+.vscode/
+.idea/
