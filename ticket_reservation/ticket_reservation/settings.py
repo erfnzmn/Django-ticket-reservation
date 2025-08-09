@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'users',
     'transport',
     'bookings',
+    'django_extensions',
 ]
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': (
